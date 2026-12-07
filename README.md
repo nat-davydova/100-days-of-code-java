@@ -1,2 +1,5 @@
-# 100-days-of-code-java
-100 Days of learning Java
+# 100 Days Of Code: Java
+
+| Day | Date | Studied | Practiced |
+| -- | -- | -- | -- |
+| 01 | Dec, 07 | Object references, Statemens (including Statements Expressions vs Expression Statements) | Solving `switch`-related problems |
